@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC Dealer - Login</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">PC Dealer</div>
+  <ul>
+    <li><a href="Portfolio.html">Home</a></li>
+    <li><a href="product.html">Products</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="login.html" class="active">Login</a></li>
+    <li><a href="logout.html" class="active">Logout</a></li>
+  </ul>
+</nav>
+
+<div class="login-container">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Username" required><br>
+  <input type="password" id="password" placeholder="Password" required><br>
+  <button onclick="login()">Login</button>
+</div>
+
+<footer>
+  © 2025 PC Dealer — All Rights Reserved
+</footer>
+
+<script>
+function login() {
+  const user = document.getElementById('username').value;
+  const pass = document.getElementById('password').value;
+
+  //  credentials
+  if(user === "dizznuts@gmail.com" && pass === "12345") {
+    alert("Login successful!");
+    window.location.href = "portfolio.html"; // redirect after login
+  } else {
+    alert("Invalid username or password");
+  }
+}
+</script>
+
+</body>
+</html>
